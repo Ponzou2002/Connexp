@@ -1,0 +1,12 @@
+{
+  "name": "connexp-poc",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "validate": "node validate.cjs"
+  },
+  "dependencies": {
+    "@viz-js/viz": "^3.32.0",
+    "js-yaml": "4.3.1"
+  }
+}
